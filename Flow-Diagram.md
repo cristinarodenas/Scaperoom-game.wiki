@@ -1,0 +1,1 @@
+**In this page, the abstract statement of the code introduced in the Arduino board, is observed. Each form represents one specific action to make the game work properly.**
