@@ -7,8 +7,8 @@ We hope you like and try to build it yourself!
 
 **In the following pages you will find:**
 
-1. Components
-2. Schematic of the electrical connections
-3. Flow diagram
-4. Video 
-5. Observations/Reflections 
+- Components
+- Schematic of the electrical connections
+- Flow diagram
+- Video 
+- Observations/Reflections 
