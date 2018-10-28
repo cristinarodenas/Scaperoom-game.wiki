@@ -1,4 +1,4 @@
-**The components used to make this game have been:**
+**The components used to make this game, have been:**
 
 _Electric components:_
 
