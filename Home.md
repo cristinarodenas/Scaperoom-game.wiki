@@ -2,8 +2,6 @@
 
 _Here you will find any information used to develop this mysterious game. All the electrical components used, a short video of how it works, how the adruino takes place and where each component is connected, or some personal conclusions of any positive or negative observation while we were building the scaperoom map game._
 
-We hope you like and try to build it yourself!
-
 
 **In the following pages you will find:**
 
@@ -12,3 +10,14 @@ We hope you like and try to build it yourself!
 - Flow diagram
 - Video 
 - Observations/Reflections 
+
+
+**Now, take a look of the final prototype:**
+
+![](https://lh3.googleusercontent.com/y4SKxQNRzrQTOQMDdScvm9dPRRhB4QWkW9yTD1msbf4scdOVk2TkGPWc_pRZfytoLykBhPwqJuzwRbe_ZkA4vD-3t8hZf_Q3-I3A1ZI0j1aygse1UBnelgodJwMkmzTe9FbWpB3gw_deu9-sFoeXR_A9j06lGIZLFNokx8fqC0NyWlLn7BB7PGrgoGGZA6a8IR3PY8FaIb1nnLAxdD-sdVgJApxs-GjF3NeRD2UHN8fl04nDHx0dVd-o-bJ-Nf-VFe5Cz2USu-uflHzV1jg9vho1-cx02mmWpWBoosAaSzm-OJoMCHv1pFjfJDiBCgA8c-U4K3O4__WZjmcAeYg8GpbAWIgFZfqJhSReNcAL9b-sZniUBxqt1czx6Ep6pYgRiTzlelahfOwA9E87mxua3YMjdBwXzcbAa0N_bgzIsL1fiaOhpNpSpGyCi3LRT0t0LnrSPo4fYctsG6t5-6y4PxHDGTiVeYmpTOWlVfnGeTJarSU5i76QmFaMpFTPGTtmaLcpwtgsazafIZ5oWVDfkLzBxXa0s3c0-8SajJEk1xEHmp6L7f0cFbziDwo6Gpxjh1dBECf1icAyaHLEDsXqJjoFgmKRzvSVBB1fmTv2Xd18ratvahEhFHbEGPgmMySRtIZ9Ip90ovgenTrLKDJv2jtX=w911-h608-no)
+
+![](https://lh3.googleusercontent.com/Sw4NCmZDIZEfQ1cMh_Ft4S9gkCaMdNR9dzVGOT67jvIfmgax7Ruh2RduWl6UJwV3IvNOar-_8XRScZ2e_gSx4IcNiDPE1lBQYikM5nBTfl2CwZf0ykNN3qUeojFK-f37Kz0U2J2JrD-n3VRM6clA_mmcpwzMVigz-SuEA6QE3D33yZviPhGmKPG0UlnkKmWUJRej0JduZuwx31AY9wjn2XjpBLUh2jiT_o1651QwW88QS5Fj_wqpt_T5aZaUkF3bW-53dwHHewnv9xqZG3T4KJkdC0iGfhUCWhT-Wo19vfRjHjHjoPDwE_33EFzqqHE8HrmG3U6PVCMve-3YxAB5inV1QgEZQQGoRhOini50VMaCiHNZh97rhzjdN7KTY8T3Qu6rdD1QSL4bo03K5hStF3e6QU5eHdjU46QddbgbhFWP5GXZ5L_22wSyDOD9oWr1e053KaJyrqdocMxryTJocPm_eL3XdC-ftEWvzFjRynBqtPegnJVOProX_AWujjtl6oocbRGmM4HxdbTIsEjBqNKJV-AYz_ZLEOLVn-BpFWe3Qk76Gb39iWZHHXGWJ-7cfrl7jTIsEwmMz4-WM56u8aoCtjcITG2fj1-HtAdsvWwWbGtTrntHq1WGA1TpRrl-k3fMz8XPFXHOz6hWXqR3lelg=w912-h608-no)
+
+
+
+_**We hope you like and try to build it yourself!**_
