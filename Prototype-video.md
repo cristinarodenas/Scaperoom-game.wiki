@@ -1,0 +1,1 @@
+**In this page is shown a quick video of how the game works.**
