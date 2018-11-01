@@ -20,6 +20,7 @@ _Here you will find any information used to develop this mysterious game. All th
 
 ![](https://github.com/cristinarodenas/Scaperoom-game/blob/master/proto3.jpg)
 
+![](https://github.com/cristinarodenas/Scaperoom-game/blob/master/interior.jpg)
 
 
 _**We hope you like and try to build it yourself!**_
